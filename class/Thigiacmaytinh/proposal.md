@@ -2,7 +2,7 @@
 
 ## Đề tài
 
-**Phân lớp ảnh X-quang u xương bằng Foundation Model trong y khoa**
+**Phân lớp ảnh X-quang u xương bằng Foundation Model trong y khoa (MED-VLM, MED-MLLM)**
 
 Đề tài tập trung nghiên cứu và xây dựng một framework tổng quát cho bài toán phân lớp ảnh X-quang xương, trong đó mô hình có nhiệm vụ hỗ trợ nhận diện ảnh bình thường, u xương lành tính và u xương ác tính. Hướng tiếp cận chính là khai thác các mô hình học sâu và Foundation Model trong y khoa, bao gồm CNN/ViT, Med-VLM và các kỹ thuật thích nghi tham số hiệu quả như LoRA/few-shot adaptation.
 
